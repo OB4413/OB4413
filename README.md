@@ -1,52 +1,30 @@
-<h1 align="center">Hi, I'm Oussama 👋</h1>
+# Hi, I’m Ousama Barais
 
-<p align="center">
-  🧠 1337 Student | 🛠️ C Developer | ⚙️ Linux Enthusiast | 💻 Future penetration tester
-</p>
+**Blockchain & Web3 Developer** · [1337 Coding School](https://1337.ma/) · Morocco
 
----
+I build Ethereum applications with Solidity and TypeScript. I’m looking for a **remote final-year internship (PFE) in blockchain engineering**.
 
-### 👨‍💻 About Me
-- 🏫 Currently studying at **1337 School Morocco**
-- 🔍 Focused on **low-level programming**, **system internals**, and **penetration tester**
-- 💡 Passionate about automation, clean code, and building smart solutions
-- 🧪 Exploring C, Shell, Assembly, Python, and Linux
-- 🎯 Goal: Become a top systems/security engineer
+[Gym Token](https://github.com/OB4413/Gymtoken) · [Webserv](https://github.com/OB4413/Webserv) · [Inception](https://github.com/OB4413/inception)
 
----
+## [Gym Token](https://github.com/OB4413/Gymtoken)
 
-### 🚀 1337 Projects (Best Repos)
-Here are some of my most challenging and fun projects at 1337:
+How can a gym member spend token rewards without first buying ETH for gas?
 
-| Project | Description |
-|--------|-------------|
-| [libft](https://github.com/OB4413/libft) | Custom standard C library functions |
-| [get_next_line](https://github.com/OB4413/get_next_line) | Reading line-by-line from a file descriptor |
-| [printf](https://github.com/OB4413/ft_printf) | Implementation of the `printf` function |
-| [minitalk](https://github.com/OB4413/minitalk) | Signal-based communication between processes |
-| [push_swap](https://github.com/OB4413/push_swap) | Sorting algorithm using a limited set of instructions |
-| [minishell](https://github.com/OB4413/minishell) | Custom Shell using parsing and execution |
-| [cub3D](https://github.com/OB4413/cub3d) | Basic 3D game using raycasting |
+I built a rewards token and marketplace using Solidity and OpenZeppelin. Members sign purchase requests, and a NestJS relayer verifies each signature, simulates the call with ethers.js and pays the gas fee on Sepolia. The contract checks the member’s signed price limit at execution time.
 
----
+[Read the marketplace contract](https://github.com/OB4413/Gymtoken/blob/main/GymToken.sol) · [View the ERC-2771 forwarder](https://github.com/OB4413/Gymtoken/blob/main/GymTokenForwarder.sol)
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OB4413&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OB4413&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+## Systems and infrastructure
 
----
+| Project | What I worked on |
+| --- | --- |
+| [Webserv](https://github.com/OB4413/Webserv) | HTTP request handling, server configuration and responses in C++. |
+| [Inception](https://github.com/OB4413/inception) | Running NGINX, WordPress and MariaDB with Docker Compose, TLS and persistent storage. |
+| [Minishell](https://github.com/OB4413/minishell) | Building a shell in C and working with processes and pipes. |
+| [NetPractice](https://github.com/OB4413/NetPractice) | IP addressing, subnetting and routing. |
 
-### 🧠 Tech Stack
-`C` `Shell` `Python` `Linux` `Git` `Vim` `Makefiles`
+I also co-developed a campus transport booking platform used by Auto Park drivers to confirm reservations for 1337 students.
 
----
+## Contact
 
-### 📫 Contact Me
-📍 Ouarzazate, Morocco  
-📧 [Email me](mailto:lionousama4@gmail.com)
-📎 LinkedIn https://www.linkedin.com/in/ousama-barais-b74a76315/
-
----
+[Email](mailto:lionousama4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ousama-barais-b74a76315/)
