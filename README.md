@@ -2,7 +2,7 @@
 
 **Blockchain & Web3 Developer** · [1337 Coding School](https://1337.ma/) · Morocco
 
-I build Ethereum applications with Solidity and TypeScript. I’m looking for a **remote final-year internship (PFE) in blockchain engineering**.
+I build Ethereum applications with Solidity and TypeScript. I’m looking for a **final-year internship (PFE) in blockchain engineering**, open to on-site, hybrid, and remote roles.
 
 [Gym Token](https://github.com/OB4413/Gymtoken) · [Webserv](https://github.com/OB4413/Webserv) · [Inception](https://github.com/OB4413/inception)
 
